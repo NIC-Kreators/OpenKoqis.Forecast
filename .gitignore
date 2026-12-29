@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & IDEs
+.DS_Store
+.idea/
+.vscode/
+
+# Data & model artifacts (keep data/README.md tracked)
+data/raw/
+data/processed/
+models/
+*.csv
+*.pkl
+*.onnx
