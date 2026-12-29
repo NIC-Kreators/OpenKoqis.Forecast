@@ -22,7 +22,7 @@ The repo name has a dot, but the Python package is `openkoqis_forecast`.
 Forecast and Api will be integrated, and **Api owns the domain model**. Before you name a field or define an input or output, read [docs/data-model.md](https://github.com/NIC-Kreators/OpenKoqis.Api/blob/HEAD/docs/data-model.md).
 
 - That document is the target model. The Bins code in Api is still a legacy MongoDB version (`LastUpdated`, `IsSmokeDetected`, ObjectId ids). Follow the document, not the legacy code. If they conflict in a way that matters, ask.
-- Never invent a second name for something Api already names. If a concept is missing there, propose it to Andrey instead of adding it silently.
+- Never invent a second name for something Api already names. If a concept is missing there, propose updating the API model instead of adding it silently.
 
 | Api model | Here (snake_case) | Rule |
 |---|---|---|
@@ -49,12 +49,12 @@ Early experimental phase — no production `src/` code yet.
 
 Update this section when something here changes.
 
-## Working with Andrey
+## Working conventions
 
-- He is a .NET backend developer. Don't explain programming basics. Explain ML ideas before you use them, so he can reason about and maintain the code.
-- Be blunt. If an approach is wrong or wasteful, say so.
-- Choose the smaller solution. If he calls something overcomplicated, cut scope instead of adding explanation.
-- Code, comments and docs are in English.
+- Assume backend engineering fluency (don't explain programming basics). Explain ML concepts briefly before introducing them so maintainers can reason about the code.
+- Be direct: if an approach is wrong or wasteful, say so.
+- Prefer the smaller solution. Cut scope instead of piling on complexity.
+- Code, comments, and docs are in English.
 - Ask before adding a dependency, changing the target, or changing the public contract.
 
 ## Scope
